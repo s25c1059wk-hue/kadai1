@@ -7,9 +7,10 @@
 ## インストール方法
 
 ```bash
-$ git clone [https://github.com/s25c1059wk-hue/kadai1.git](https://github.com/s25c1059wk-hue/kadai1.git)
-
-$cd kadai1$ chmod +x budget_left
+$ git clone https://github.com/s25c1059wk-hue/kadai1.git
+$cd kadai1
+$ chmod +x budget_left
+```
 
 ## 使い方
 
